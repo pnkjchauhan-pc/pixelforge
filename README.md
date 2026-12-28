@@ -1,75 +1,151 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# PIXELFORGE — Generative Art Studio
 
-Currently, two official plugins are available:
+A mathematical generative art studio that transforms equations, algorithms, and mathematical patterns into digital artwork.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Built with React, TypeScript, and HTML Canvas.
 
-## React Compiler
+## Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+PIXELFORGE is an interactive creative application where users can explore mathematical concepts through generative art. Users can select mathematical equations, experiment with visual parameters, customise colours, and create unique digital compositions.
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Equation Studio
+- Explore famous mathematical equations.
+- Enter custom mathematical expressions.
+- Generate artwork using different equation types.
+- Support for function, parametric, polar, and fractal rendering.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Fractal Studio
+- Generate Mandelbrot fractal artwork.
+- Experiment with complexity and colour palettes.
+- Explore mathematical patterns visually.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Particle Universe
+- Create dynamic particle-based compositions.
+- Explore mathematical flow-field behaviour.
+- Adjust particle density and visual settings.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Geometry Lab
+- Generate mathematical geometric patterns.
+- Explore spirals, Fibonacci patterns, symmetry, and waves.
+- Experiment with complexity and colour.
 
+### Creative Tools
+- Custom gradient editor.
+- Multiple colour palettes.
+- Canvas zoom and fullscreen controls.
+- Randomise artwork parameters.
+- Save creations to a personal gallery.
+- Export artwork as images.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| React | User interface |
+| TypeScript | Application logic and type safety |
+| Vite | Development and build tooling |
+| HTML Canvas | Mathematical artwork rendering |
+| mathjs | Mathematical expression parsing |
+| Lucide React | Interface icons |
+| CSS | Styling and responsive layout |
+| LocalStorage | Local artwork gallery persistence |
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/pnkjchauhan-pc/pixelforge.git
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Navigate into the project:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+cd pixelforge
 ```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+### Production Build
+
+To create a production build:
+
+```bash
+npm run build
+```
+
+## Project Structure
+
+```text
+pixelforge/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.tsx
+│   ├── App.css
+│   ├── EquationCanvas.tsx
+│   ├── EquationStudio.tsx
+│   ├── FractalCanvas.tsx
+│   ├── ParticleCanvas.tsx
+│   ├── GeometryCanvas.tsx
+│   ├── GradientEditor.tsx
+│   ├── CanvasTools.tsx
+│   ├── WelcomeScreen.tsx
+│   ├── index.css
+│   └── main.tsx
+├── package.json
+└── vite.config.ts
+```
+
+## Mathematical Concepts
+
+PIXELFORGE explores mathematical ideas through visual computation, including:
+
+- Complex numbers and iterative fractal generation.
+- Trigonometric functions.
+- Parametric equations.
+- Polar coordinates.
+- Geometric transformations.
+- Mathematical flow fields.
+
+## Future Improvements
+
+- Additional fractal algorithms.
+- More advanced mathematical rendering.
+- High-resolution export options.
+- Expanded artwork gallery.
+- Performance optimisation.
+- Additional creative controls.
+
+## Author
+
+**Pankaj Chauhan**
+
+GitHub: [@pnkjchauhan-pc](https://github.com/pnkjchauhan-pc)
+
+## License
+
+This project is currently developed as a personal portfolio project.
