@@ -1,0 +1,106 @@
+
+.canvas-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 12px 16px;
+  background: #11111d;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  margin-bottom: 14px;
+  color: #c4c4d4;
+  font-family: inherit;
+}
+
+.canvas-zoom-controls {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.canvas-tool-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 9px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 8px;
+  background: #1b1b2b;
+  color: #d4d4e4;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.canvas-tool-button:hover:not(:disabled) {
+  background: #29243e;
+  border-color: #8b5cf6;
+  color: #c4b5fd;
+}
+
+.canvas-tool-button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.zoom-value {
+  min-width: 42px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: #c4b5fd;
+}
+
+.canvas-background-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: #a1a1b5;
+}
+
+.canvas-background-control select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #1b1b2b;
+  color: #e4e4ef;
+  outline: none;
+  cursor: pointer;
+}
+
+.canvas-background-control select:focus {
+  border-color: #8b5cf6;
+}
+
+.fullscreen-button {
+  font-size: 12px;
+}
+
+.canvas-panel:fullscreen {
+  width: 100%;
+  height: 100%;
+  padding: 24px;
+  background: #080812;
+  overflow: auto;
+}
+
+@media (max-width: 650px) {
+  .canvas-tools {
+    justify-content: flex-start;
+  }
+
+  .canvas-background-control {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .fullscreen-button {
+    margin-left: auto;
+  }
+}

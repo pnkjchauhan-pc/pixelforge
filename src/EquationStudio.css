@@ -1,0 +1,280 @@
+
+.equation-studio {
+  width: 100%;
+  min-height: 100%;
+  padding: 30px;
+  color: #f4f0ff;
+  background: #0d0b14;
+  border: 1px solid rgba(167, 139, 250, 0.12);
+  border-radius: 18px;
+}
+
+.equation-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.equation-heading-icon {
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c4a5ff;
+  background: rgba(139, 92, 246, 0.16);
+  border: 1px solid rgba(167, 139, 250, 0.25);
+  border-radius: 15px;
+}
+
+.equation-eyebrow {
+  margin: 0 0 5px;
+  color: #a78bfa;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.equation-heading h2 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 750;
+  letter-spacing: -0.8px;
+}
+
+.equation-heading p:last-child {
+  margin: 6px 0 0;
+  color: #9690a7;
+  font-size: 13px;
+}
+
+.equation-layout {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.85fr) minmax(0, 1.5fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.equation-library,
+.equation-workbench {
+  min-width: 0;
+  padding: 22px;
+  background: #15121f;
+  border: 1px solid rgba(167, 139, 250, 0.12);
+  border-radius: 15px;
+}
+
+.equation-section-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 19px;
+  color: #c4b5fd;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.equation-preset-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.equation-preset {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 14px;
+  text-align: left;
+  color: #e8e2f5;
+  background: #1b1728;
+  border: 1px solid transparent;
+  border-radius: 11px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.equation-preset:hover {
+  background: #241d35;
+  border-color: rgba(167, 139, 250, 0.35);
+  transform: translateY(-1px);
+}
+
+.equation-preset.selected {
+  background: rgba(139, 92, 246, 0.15);
+  border-color: #8b5cf6;
+  box-shadow: 0 0 18px rgba(139, 92, 246, 0.08);
+}
+
+.preset-name {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.preset-category {
+  color: #928aa5;
+  font-size: 10px;
+}
+
+.preset-equation {
+  color: #c4b5fd;
+  font-family: "Consolas", monospace;
+  font-size: 12px;
+}
+
+.equation-workbench {
+  display: flex;
+  flex-direction: column;
+}
+
+.equation-description {
+  margin-bottom: 20px;
+  padding: 14px;
+  background: rgba(139, 92, 246, 0.09);
+  border-left: 3px solid #9b7cf7;
+  border-radius: 8px;
+}
+
+.equation-description strong {
+  color: #ddd2ff;
+  font-size: 13px;
+}
+
+.equation-description p {
+  margin: 6px 0 0;
+  color: #a49bb6;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.equation-label {
+  margin: 17px 0 8px;
+  color: #c9c1d8;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.equation-input,
+.equation-select,
+.equation-name-input {
+  width: 100%;
+  padding: 13px 14px;
+  color: #f3edff;
+  background: #0d0b14;
+  border: 1px solid #30283f;
+  border-radius: 9px;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  transition: border-color 0.2s ease;
+}
+
+.equation-input {
+  resize: vertical;
+  min-height: 65px;
+  font-family: "Consolas", monospace;
+  line-height: 1.6;
+}
+
+.equation-input:focus,
+.equation-select:focus,
+.equation-name-input:focus {
+  border-color: #9b7cf7;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1);
+}
+
+.equation-select {
+  cursor: pointer;
+}
+
+.equation-select option {
+  color: #ffffff;
+  background: #15121f;
+}
+
+.equation-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 9px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.equation-message.error {
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.equation-message.success {
+  color: #86efac;
+  background: rgba(34, 197, 94, 0.1);
+  border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+.equation-generate-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 22px;
+  padding: 14px;
+  color: white;
+  background: linear-gradient(110deg, #7c3aed, #a855f7);
+  border: none;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.equation-generate-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(139, 92, 246, 0.25);
+}
+
+.equation-hint {
+  margin: 14px 0 0;
+  color: #827b91;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .equation-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .equation-preset-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .equation-studio {
+    padding: 16px;
+  }
+
+  .equation-library,
+  .equation-workbench {
+    padding: 16px;
+  }
+
+  .equation-heading h2 {
+    font-size: 21px;
+  }
+
+  .equation-preset-list {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,131 @@
+
+.gradient-editor {
+  padding: 16px;
+  background: #11111d;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  color: #e4e4ef;
+}
+
+.gradient-editor-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.gradient-editor-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.gradient-editor-title svg {
+  color: #a78bfa;
+}
+
+.gradient-reset-button,
+.gradient-add-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 7px;
+  background: #1b1b2b;
+  color: #c4b5fd;
+  font-size: 11px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.gradient-reset-button:hover,
+.gradient-add-button:hover:not(:disabled) {
+  background: #29243e;
+  border-color: #8b5cf6;
+}
+
+.gradient-preview {
+  width: 100%;
+  height: 42px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 16px;
+}
+
+.gradient-color-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.gradient-color-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  background: #191927;
+  border-radius: 8px;
+}
+
+.gradient-color-picker {
+  width: 30px;
+  height: 30px;
+  overflow: hidden;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  flex-shrink: 0;
+}
+
+.gradient-color-picker input {
+  width: 42px;
+  height: 42px;
+  margin: -6px;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+}
+
+.gradient-color-item span {
+  flex: 1;
+  font-size: 11px;
+  color: #b8b8ca;
+  font-family: monospace;
+}
+
+.gradient-remove-button {
+  width: 25px;
+  height: 25px;
+  border: none;
+  border-radius: 5px;
+  background: transparent;
+  color: #a1a1b5;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.gradient-remove-button:hover {
+  background: rgba(239, 68, 68, 0.12);
+  color: #f87171;
+}
+
+.gradient-add-button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px;
+}
+
+.gradient-add-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.gradient-editor-hint {
+  margin: 10px 0 0;
+  color: #77778d;
+  font-size: 10px;
+  line-height: 1.5;
+}
