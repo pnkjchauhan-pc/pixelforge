@@ -1,61 +1,95 @@
-
 # PIXELFORGE — Generative Art Studio
 
-A mathematical generative art studio that transforms equations, algorithms, and mathematical patterns into digital artwork.
+**Create images using mathematics.**
 
-Built with React, TypeScript, and HTML Canvas.
+PIXELFORGE is an interactive mathematical generative art studio that transforms equations, algorithms, and mathematical patterns into digital artwork.
 
-## Overview
+Built using React, TypeScript, HTML Canvas, and mathjs, PIXELFORGE allows users to explore mathematical concepts creatively by generating, customising, and saving unique digital compositions.
 
-PIXELFORGE is an interactive creative application where users can explore mathematical concepts through generative art. Users can select mathematical equations, experiment with visual parameters, customise colours, and create unique digital compositions.
+---
+
+## Application Screenshots
+
+### Welcome Screen
+
+![Custom Equation](<public/screenshots/01 welcome.png>)
+
+![Famous Equations](<public/screenshots/02 welcome.png>)
+
+### Fractal Studio
+
+![Fractal Studio](<public/screenshots/03 Fractal.png>)
+
+### Particle Universe
+
+![Particle Universe](<public/screenshots/04 particle.png>)
+
+### Geometry Lab
+
+![Geometry Lab](<public/screenshots/05 geometery.png>)
+
+### Equation Studio
+
+![Equation Studio](<public/screenshots/06 equation.png>)
+
+---
 
 ## Features
 
-### Equation Studio
+### 1. Equation Studio
 - Explore famous mathematical equations.
 - Enter custom mathematical expressions.
-- Generate artwork using different equation types.
+- Generate artwork from mathematical functions.
 - Support for function, parametric, polar, and fractal rendering.
 
-### Fractal Studio
+### 2. Fractal Studio
 - Generate Mandelbrot fractal artwork.
-- Experiment with complexity and colour palettes.
-- Explore mathematical patterns visually.
+- Explore complex mathematical patterns.
+- Adjust fractal complexity and visual parameters.
+- Experiment with different colour palettes.
 
-### Particle Universe
-- Create dynamic particle-based compositions.
+### 3. Particle Universe
+- Generate dynamic particle-based compositions.
 - Explore mathematical flow-field behaviour.
-- Adjust particle density and visual settings.
+- Adjust particle density.
+- Create unique visual patterns.
 
-### Geometry Lab
+### 4. Geometry Lab
 - Generate mathematical geometric patterns.
 - Explore spirals, Fibonacci patterns, symmetry, and waves.
-- Experiment with complexity and colour.
+- Experiment with complexity and colour combinations.
 
-### Creative Tools
+### 5. Creative Tools
 - Custom gradient editor.
-- Multiple colour palettes.
-- Canvas zoom and fullscreen controls.
+- Multiple predefined colour palettes.
+- Canvas zoom controls.
+- Fullscreen canvas.
 - Randomise artwork parameters.
 - Save creations to a personal gallery.
 - Export artwork as images.
+
+---
 
 ## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| React | User interface |
-| TypeScript | Application logic and type safety |
-| Vite | Development and build tooling |
+| React | User interface development |
+| TypeScript | Type-safe application logic |
+| Vite | Development server and build tooling |
 | HTML Canvas | Mathematical artwork rendering |
-| mathjs | Mathematical expression parsing |
+| mathjs | Mathematical expression parsing and evaluation |
 | Lucide React | Interface icons |
-| CSS | Styling and responsive layout |
+| CSS3 | Styling and responsive design |
 | LocalStorage | Local artwork gallery persistence |
+
+---
 
 ## Getting Started
 
 ### Prerequisites
+
+Make sure you have the following installed:
 
 - Node.js
 - npm
@@ -63,66 +97,93 @@ PIXELFORGE is an interactive creative application where users can explore mathem
 
 ### Installation
 
-Clone the repository:
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/pnkjchauhan-pc/pixelforge.git
 ```
 
-Navigate into the project:
+**2. Navigate to the project directory**
 
 ```bash
 cd pixelforge
 ```
 
-Install dependencies:
+**3. Install dependencies**
 
 ```bash
 npm install
 ```
 
-Start the development server:
+**4. Start the development server**
 
 ```bash
 npm run dev
 ```
 
-Open the local URL displayed in your terminal.
+**5. Open the application**
+
+Open the local URL displayed in your terminal, usually:
+
+```text
+http://localhost:5173/
+```
 
 ### Production Build
 
-To create a production build:
+To generate an optimised production build:
 
 ```bash
 npm run build
 ```
 
+---
+
 ## Project Structure
 
 ```text
 pixelforge/
+│
 ├── public/
+│   └── screenshots/
+│       ├── 01 welcome.png
+│       ├── 02 welcome.png
+│       ├── 03 Fractal.png
+│       ├── 04 particle.png
+│       ├── 05 geometery.png
+│       └── 06 equation.png
+│
 ├── src/
 │   ├── assets/
 │   ├── App.tsx
 │   ├── App.css
+│   ├── CanvasTools.tsx
+│   ├── CanvasTools.css
 │   ├── EquationCanvas.tsx
 │   ├── EquationStudio.tsx
+│   ├── EquationStudio.css
 │   ├── FractalCanvas.tsx
 │   ├── ParticleCanvas.tsx
 │   ├── GeometryCanvas.tsx
 │   ├── GradientEditor.tsx
-│   ├── CanvasTools.tsx
+│   ├── GradientEditor.css
 │   ├── WelcomeScreen.tsx
+│   ├── WelcomeScreen.css
 │   ├── index.css
 │   └── main.tsx
+│
+├── index.html
 ├── package.json
+├── package-lock.json
+├── tsconfig.json
 └── vite.config.ts
 ```
 
+---
+
 ## Mathematical Concepts
 
-PIXELFORGE explores mathematical ideas through visual computation, including:
+PIXELFORGE explores mathematical concepts through visual computation, including:
 
 - Complex numbers and iterative fractal generation.
 - Trigonometric functions.
@@ -130,15 +191,20 @@ PIXELFORGE explores mathematical ideas through visual computation, including:
 - Polar coordinates.
 - Geometric transformations.
 - Mathematical flow fields.
+- Iterative mathematical algorithms.
+
+---
 
 ## Future Improvements
 
 - Additional fractal algorithms.
-- More advanced mathematical rendering.
-- High-resolution export options.
-- Expanded artwork gallery.
-- Performance optimisation.
-- Additional creative controls.
+- Advanced mathematical rendering.
+- High-resolution artwork export.
+- Expanded gallery capabilities.
+- Rendering performance optimisation.
+- Additional mathematical visualisation techniques.
+
+---
 
 ## Author
 
@@ -146,6 +212,14 @@ PIXELFORGE explores mathematical ideas through visual computation, including:
 
 GitHub: [@pnkjchauhan-pc](https://github.com/pnkjchauhan-pc)
 
+---
+
+## Repository
+
+[PIXELFORGE — GitHub Repository](https://github.com/pnkjchauhan-pc/pixelforge)
+
+---
+
 ## License
 
-This project is currently developed as a personal portfolio project.
+This project is currently developed as a personal portfolio project. No open-source licence has been assigned yet.
